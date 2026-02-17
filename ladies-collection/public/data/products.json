@@ -1,0 +1,44 @@
+[
+  
+  {
+    "id": 2,
+    "name": " Kurti",
+    "price": 4499,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "/assets/images/kurti1.jpg",
+      "/assets/images/kurti-image2.jpeg"
+     
+    ],
+    
+    "description": "Elegant  kurti"
+  },
+  {
+    "id": 1,
+    "name": "Floral Kurti",
+    "price": 24999,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "/assets/HomeImage/Home1IMG_4250.jpg",
+      "/assets/images/kurti2.jpg"
+    ],
+    "video": "/assets/videos/kurti1.mp4",
+    "description": "Elegant  Lehenga"
+  },
+  {
+    "id": 3,
+    "name": "Lehenga &  Saree",
+    "price": 24999,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "/assets/images/Festive3.jpg",
+      "/assets/images/Festive2.jpg",
+      "/assets/images/Saree1.JPG",
+      "/assets/images/Saree2.JPG"
+    ],
+   
+    "description": "Elegant Lehenga"
+  }
+  
+  
+]
